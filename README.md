@@ -1,16 +1,22 @@
-# React + Vite
+# [ABC] Yönetim Paneli
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+-Hazırlayan: [Ege Çelebi]
+-Ders BPR215 İnternet Programcılığı I
+-Kullanıcı: Stüdyo yöneticisi
 
-Currently, two official plugins are available:
+ ## Salonlar ve dersler
+ -[Salon 1]: [Ders türleri]
+ -[Salon 2]: [Ders türleri]
+ -[Salon 3]: [Ders türleri]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# Teknik Bilgiler
+- Node.js: 24.22.3 LTS | npm: 11.9.0
+- react: 19.3.1 | react-dom: 8.3.6
+- vite: 8.3.6 | @vitejs/plugin-react: 8.3.6
+- Dil ve stil: JavaScript, JSX,CSS
+-Branch'ler: main,developer
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Yerelde çalıştırma
+1. Repo klasöründe npm ci çalıştırın
+2. npm run dev yazın
+3. Terminaldeki local adresini açın
