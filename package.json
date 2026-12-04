@@ -1,5 +1,5 @@
 {
-  "name": "studio-management-starter",
+  "name": "studio-management-ui",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -25,3 +25,4 @@
     "vite": "^8.3.6"
   }
 }
+

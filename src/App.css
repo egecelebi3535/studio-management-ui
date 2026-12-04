@@ -43,3 +43,22 @@ body {
   border-bottom: 1px solid #ddd;
   text-align: left;
 }
+
+.panel-layout {display:flex; gap: 40px;}
+
+.panel-body {flex:1; min-width: 0;}
+.sidebar {display:flex;gap:12px; flex-direction: column;}
+@media (max-width: 700px) {.panel-layout {flex-direction:column;}
+.sidebar {flex-direction: row;
+flex-wrap:wrap}
+}
+/*
+Daha önce value değerlerini kendimiz seçtik childeren ise reactın bu içeriği aktarırken kullandığı addır isimdir
+Layout: Dış çerçeveyi bilir, onun içine yerleşicek sayfanın tüm ayrıntılarını bilmez childeren değerini hiç kullanmazsak App dosyasında home page yazsa bile
+kartlar görünmez
+*/
+
+/*
+min-width: 0 onun küçünebilmesine izin verir daha önce schedul için yazdığımız owerflow-x:auto geniş tablonun kendi alanında kaymasına yardımcı olur
+hazır bir yerleşime olanlar iki farklı düzene üst üste eklemek yerine kendi class ve kuralları ile aynı davranışı koruyabilir
+*/
